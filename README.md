@@ -4,7 +4,7 @@
 
 I'm a fifth-semester Computer Science undergraduate at Mehr Alborz University, currently attending Sematec's Comprehensive AI course. I enjoy turning AI concepts into practical software and developing reliable, user-focused applications.
 
-I'm open to **junior developer and internship opportunities in Karaj and Alborz Province**, including full-time and part-time roles.
+I'm open to **junior developer and internship opportunities in Karaj and Alborz Province**, including full-time and part-time roles. I am also interested in **international remote freelance projects and project-based collaborations**, where the engagement is available to contractors based in Iran.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/amir-mohammad-karimi-a7a90a328/)
 
@@ -55,6 +55,15 @@ An interactive image and video processing studio developed with Python, Streamli
 
 - B.Sc. Computer Science — Mehr Alborz University, in progress
 - Comprehensive AI course — Sematec, in progress
+
+## Remote project services
+
+- Persian speech-to-text prototypes, transcription workflows and transcript normalization
+- Image and video object detection prototypes using OpenCV and YOLO
+- Python automation and lightweight Streamlit/Gradio applications
+- AI proof-of-concept development, testing and documentation
+
+Open to small, clearly scoped projects and collaborative prototyping.
 
 ## Collaboration
 
