@@ -10,7 +10,7 @@ I'm open to **junior developer and internship opportunities in Karaj and Alborz 
 
 ## Selected projects
 
-### RAMA — Personal AI Assistant
+### [RAMA — Personal AI Assistant](projects/rama.md)
 *Independent project · In development*
 
 A personal assistant designed to understand user requests and perform practical computer tasks.
@@ -20,7 +20,7 @@ A personal assistant designed to understand user requests and perform practical 
 - Focus on user-confirmed actions and safe execution
 - Exploring bilingual Persian and English interaction
 
-### PersianSTT Pro — Persian Speech-to-Text
+### [PersianSTT Pro — Persian Speech-to-Text](projects/persian-stt.md)
 *Independent project · Prototype / ongoing refinement*
 
 An offline-oriented Persian transcription application for Windows, using Whisper-based speech recognition.
@@ -30,7 +30,7 @@ An offline-oriented Persian transcription application for Windows, using Whisper
 - Text normalization and transcription quality evaluation
 - Windows distribution and GPU/CPU inference experiments
 
-### AI Image Processing & Object Detection Studio
+### [AI Image Processing & Object Detection Studio](projects/computer-vision.md)
 *Course and portfolio project*
 
 An interactive image and video processing studio developed with Python, Streamlit, OpenCV and YOLOv8.
