@@ -1,16 +1,63 @@
-## Hi there 👋
+# Amir Mohammad Karimi
 
-<!--
-**amirmhkr85-ops/amirmhkr85-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Python Developer | Computer Vision | Speech Recognition | AI Automation**
 
-Here are some ideas to get you started:
+I'm a fifth-semester Computer Science undergraduate at Mehr Alborz University, currently attending Sematec's Comprehensive AI course. I enjoy turning AI concepts into practical software and developing reliable, user-focused applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm open to **junior developer and internship opportunities in Karaj and Alborz Province**, including full-time and part-time roles.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/amir-mohammad-karimi-a7a90a328/)
+
+## Selected projects
+
+### RAMA — Personal AI Assistant
+*Independent project · In development*
+
+A personal assistant designed to understand user requests and perform practical computer tasks.
+
+- Windows application and folder automation using Python
+- Text and voice interaction workflows
+- Focus on user-confirmed actions and safe execution
+- Exploring bilingual Persian and English interaction
+
+### PersianSTT Pro — Persian Speech-to-Text
+*Independent project · Prototype / ongoing refinement*
+
+An offline-oriented Persian transcription application for Windows, using Whisper-based speech recognition.
+
+- Persian audio-to-text transcription and audio file processing
+- Experimentation with faster-whisper and model performance
+- Text normalization and transcription quality evaluation
+- Windows distribution and GPU/CPU inference experiments
+
+### AI Image Processing & Object Detection Studio
+*Course and portfolio project*
+
+An interactive image and video processing studio developed with Python, Streamlit, OpenCV and YOLOv8.
+
+- Image transformation, filtering and noise processing
+- Before/after preview, edit history and undo
+- Image and video object detection with selectable classes
+- Bounding boxes and confidence scores for detected objects
+
+## Technical focus
+
+| Area | Tools and concepts |
+| --- | --- |
+| Programming | Python |
+| Computer vision | OpenCV, YOLOv8, NumPy |
+| Speech recognition | Whisper, faster-whisper, Persian text normalization |
+| Prototyping | Streamlit, Gradio |
+| Automation | Windows workflows, AI assistants |
+| Currently learning | Machine learning, deep learning, practical AI development |
+
+## Education
+
+- B.Sc. Computer Science — Mehr Alborz University, in progress
+- Comprehensive AI course — Sematec, in progress
+
+## Collaboration
+
+Interested in building useful AI products, learning from experienced developers, and contributing to real-world projects in software and artificial intelligence.
+
+> This portfolio summarizes my projects. Source code and private implementation details are not included here.
