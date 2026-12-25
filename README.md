@@ -4,7 +4,7 @@
 
 I'm a fifth-semester Computer Science undergraduate at Mehr Alborz University, currently attending Sematec's Comprehensive AI course. I enjoy turning AI concepts into practical software and developing reliable, user-focused applications.
 
-I'm open to **junior developer and internship opportunities in Karaj and Alborz Province**, including full-time and part-time roles. I am also interested in **international remote freelance projects and project-based collaborations**, where the engagement is available to contractors based in Iran.
+Based in Karaj, Iran, I am available for **fully remote freelance projects, project-based contracts, and junior AI/Python roles** across Iran, including full-time and part-time remote work. I'm also open to international remote collaborations where engagement is available to contractors based in Iran. I am not seeking on-site or hybrid positions.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/amir-mohammad-karimi-a7a90a328/)
 
