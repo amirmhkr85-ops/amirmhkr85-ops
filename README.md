@@ -10,7 +10,7 @@ Based in Karaj, Iran, I am available for **fully remote freelance projects, proj
 
 ## Selected projects
 
-### [RAMA — Personal AI Assistant](projects/rama.md)
+### [RAMA — Personal AI Assistant](https://github.com/amirmhkr85-ops/rama-ai-assistant)
 *Independent project · In development*
 
 A personal assistant designed to understand user requests and perform practical computer tasks.
