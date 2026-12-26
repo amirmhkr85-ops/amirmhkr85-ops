@@ -30,7 +30,7 @@ An offline-oriented Persian transcription application for Windows, using Whisper
 - Text normalization and transcription quality evaluation
 - Windows distribution and GPU/CPU inference experiments
 
-### [AI Image Processing & Object Detection Studio](projects/computer-vision.md)
+### [AI Image Processing & Object Detection Studio](https://github.com/amirmhkr85-ops/computer-vision-studio)
 *Course and portfolio project*
 
 An interactive image and video processing studio developed with Python, Streamlit, OpenCV and YOLOv8.
