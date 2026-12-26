@@ -20,7 +20,7 @@ A personal assistant designed to understand user requests and perform practical 
 - Focus on user-confirmed actions and safe execution
 - Exploring bilingual Persian and English interaction
 
-### [PersianSTT Pro — Persian Speech-to-Text](projects/persian-stt.md)
+### [PersianSTT Pro — Persian Speech-to-Text](https://github.com/amirmhkr85-ops/persian-stt-pro)
 *Independent project · Prototype / ongoing refinement*
 
 An offline-oriented Persian transcription application for Windows, using Whisper-based speech recognition.
